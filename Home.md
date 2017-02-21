@@ -1,1 +1,1 @@
-.
+[Chi tiết tính năng](https://github.com/voz-living/chrome-extension-react/wiki/Voz-Living-Features)
