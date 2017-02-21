@@ -1,0 +1,53 @@
+# Các tính năng của Voz Living 
+
+## Xoá quảng cáo
+Ẩn/Xoá quảng cáo
+* Giảm dung lượng đường truyền
+* Đỡ hao pin/  điện
+
+## Thông báo khi có người trích dẫn
+Khi có người trích dẫn / quote. Extension sẽ báo cho bạn biết
+Xem lại danh sách 20 trích dẫn gần nhất
+### Hạn chế
+Vì tính năg này dựa trên chức năng tìm kiếm của diễn đàn cho nên
+- Không chính xác nếu tên tài khoản không đủ độ "độc"
+- Không thể lấy trích dẫn nếu chức năng tìm kiếm của diễn đàn bị khoá
+
+## Xem trước thớt (Mới được thêm tính năng)
+Không cần phải click vào thớt, bạn vẫn có thể xem qua trước thớt hoặc thậm chí xem hết thớt 1 cách nhanh gọn lẹ.
+Tính năng:
+* Qua lại giữa các post trong thớt bằng phím mũi tên
+* Mở ra tab mới
+* Đi tới post cuối cùng/ đầu tiên
+### Cập nhật danh sách thớt mà không cần tải lại trang
+Bấm nút refresh ở thanh bên cạnh hoặc Cmd+R
+
+## Xử lý đường dẫn
+* Bỏ redirect
+* Tự động phát hiện và khôi phục link (vì một số bạn không thể post link)
+* Nhúng Youtube player để xem ngay trong thớt nếu là link youtube
+* Nhúng hình nếu là link hình
+
+
+## Theo dõi thớt / Subscription
+Những thớt đã subscribed sẽ được check thường xuyên (2 phút 1 lần và tuần tự) và tổng hợp ở thanh bên trái.
+* Dự tính số bài mới kể từ lần xem gần nhất
+* Đi tới post xem lần trước để tiếp tục "hóng" 
+* Theo dõi/ Bỏ theo dõi nhanh ở bên trái/ dưới thay vì phải qua 2-3 bước
+
+## Các tính năng khác 
+### Trích dẫn nhanh
+Trích dẫn một lúc nhiều bài ngay tại "Trả lời nhanh" thay vì phải vào advanced post
+### Tự động thu nhỏ trích dẫn
+### Thêm emoticon vào trả lời nhanh 
+Bộ emoticon hoàn thiện, nhiều hơn cả trong Advanced post
+### Shortcut tới F17 hay bất kì thớt, link nào do bạn chọn 
+
+# Góp ý / Phản hồi
+## Github
+https://github.com/voz-living/chrome-extension-react/issues
+## Thớt 
+https://vozforums.com/showthread.php?t=2846050
+## Facebook Fanpage
+https://www.facebook.com/VozLiving
+
