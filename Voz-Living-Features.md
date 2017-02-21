@@ -8,6 +8,7 @@
 Mở rộng toàn màn hình dành cho các bạn có màn hình rộng
 
 ## Thông báo khi có người trích dẫn
+![](http://i.imgur.com/rOZbkdZ.png)
 Khi có người trích dẫn / quote. Extension sẽ báo cho bạn biết
 Xem lại danh sách 20 trích dẫn gần nhất
 ### Hạn chế
@@ -16,6 +17,7 @@ Vì tính năg này dựa trên chức năng tìm kiếm của diễn đàn cho 
 - Không thể lấy trích dẫn nếu chức năng tìm kiếm của diễn đàn bị khoá
 
 ## Xem trước thớt (Mới được thêm tính năng)
+![](http://i.imgur.com/dzNdiEy.png)
 Không cần phải click vào thớt, bạn vẫn có thể xem qua trước thớt hoặc thậm chí xem hết thớt 1 cách nhanh gọn lẹ.
 Tính năng:
 * Qua lại giữa các post trong thớt bằng phím mũi tên
@@ -32,6 +34,7 @@ Bấm nút refresh ở thanh bên cạnh hoặc Cmd+R
 
 
 ## Theo dõi thớt / Subscription
+![](http://i.imgur.com/eLCIWNi.png)
 Những thớt đã subscribed sẽ được check thường xuyên (2 phút 1 lần và tuần tự) và tổng hợp ở thanh bên trái.
 * Dự tính số bài mới kể từ lần xem gần nhất
 * Đi tới post xem lần trước để tiếp tục "hóng" 
@@ -42,10 +45,12 @@ Những thớt đã subscribed sẽ được check thường xuyên (2 phút 1 l
 Trích dẫn một lúc nhiều bài ngay tại "Trả lời nhanh" thay vì phải vào advanced post
 ### Tự động thu nhỏ trích dẫn
 ### Thêm emoticon vào trả lời nhanh 
+![](http://i.imgur.com/bAEOT3s.png)
 Bộ emoticon hoàn thiện, nhiều hơn cả trong Advanced post
 ### Shortcut tới F17 hay bất kì thớt, link nào do bạn chọn 
-
+![](http://i.imgur.com/i9jw1Fm.png)
 ## Tuỳ chọn
+![](http://i.imgur.com/CMrVMZt.png)
 Tắt mở tính năng tuỳ nhu cầu, hiện tại có các lựa chọn cho các tính năng:
 * Mở rộng toàn màn hình [Tắt/mở]
 * Xoá quảng cáo [Tắt/mở]
