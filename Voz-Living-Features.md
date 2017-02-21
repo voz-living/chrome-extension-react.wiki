@@ -1,9 +1,11 @@
 # Các tính năng của Voz Living 
 
-## Xoá quảng cáo
+## Xoá quảng cáo, mở rộng toàn màn hình
 Ẩn/Xoá quảng cáo
 * Giảm dung lượng đường truyền
 * Đỡ hao pin/  điện
+
+Mở rộng toàn màn hình dành cho các bạn có màn hình rộng
 
 ## Thông báo khi có người trích dẫn
 Khi có người trích dẫn / quote. Extension sẽ báo cho bạn biết
@@ -42,6 +44,17 @@ Trích dẫn một lúc nhiều bài ngay tại "Trả lời nhanh" thay vì ph�
 ### Thêm emoticon vào trả lời nhanh 
 Bộ emoticon hoàn thiện, nhiều hơn cả trong Advanced post
 ### Shortcut tới F17 hay bất kì thớt, link nào do bạn chọn 
+
+## Tuỳ chọn
+Tắt mở tính năng tuỳ nhu cầu, hiện tại có các lựa chọn cho các tính năng:
+* Mở rộng toàn màn hình [Tắt/mở]
+* Xoá quảng cáo [Tắt/mở]
+* Xử lý link [Tắt/mở]
+* Thêm emoticon vào trích dẫn nhanh [Tắt/mở]
+* Thông báo trích dẫn [Tắt/mở]
+* Tự động thu nhỏ trích dẫn [Tắt/mở]
+* Trích dẫn nhanh [Tắt/mở]
+* Thời gian kiểm tra trích dẫn thường xuyên [phút]
 
 # Góp ý / Phản hồi
 ## Github
