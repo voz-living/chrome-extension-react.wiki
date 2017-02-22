@@ -62,8 +62,11 @@ Tắt mở tính năng tuỳ nhu cầu, hiện tại có các lựa chọn cho c
 * Thời gian kiểm tra trích dẫn thường xuyên [phút]
 
 # Góp ý / Phản hồi
+_Theo thứ tự ưu tiên xử lý_
 ## Github
 https://github.com/voz-living/chrome-extension-react/issues
+## Google Form
+https://voz-living.github.io/voz-living-feedback/
 ## Thớt 
 https://vozforums.com/showthread.php?t=2846050
 ## Facebook Fanpage
