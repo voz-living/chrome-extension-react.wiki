@@ -7,3 +7,6 @@ Minh hoạ:
 * Bạn sẽ không soạn thảo được trong quá trình upload hình
 * Copy hình khác với copy file hình, đa số trình xem/soạn thảo hình hiện nay đều hỗ trợ cho phép copy hình
 * Windows 7 trở lên có snipper giúp chụp màn hình rất tiện và có nút copy khá bự sau khi chụp ^^
+
+### Credits
+Yêu cầu bởi bạn xdhcda.genk.vn@gmail.com
