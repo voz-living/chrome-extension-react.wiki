@@ -1,5 +1,7 @@
 # Các tính năng của Voz Living 
-
+* [Chuyển trang bằng phím mũi tên](https://github.com/voz-living/chrome-extension-react/wiki/Feature:-Chuy%E1%BB%83n-trang-b%E1%BA%B1ng-ph%C3%ADm-m%C5%A9i-t%C3%AAn-%E1%BB%9F-trang-danh-s%C3%A1ch-th%E1%BB%9Bt)
+* [Dán hình vào khung soạn thảo](https://github.com/voz-living/chrome-extension-react/wiki/Feature:-D%C3%A1n-h%C3%ACnh-v%C3%A0o-khung-so%E1%BA%A1n-th%E1%BA%A3o)
+* [V/v Thông tin người dùng](https://github.com/voz-living/chrome-extension-react/wiki/V-v-D%E1%BB%AF-li%E1%BB%87u-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
 ## Xoá quảng cáo, mở rộng toàn màn hình
 Ẩn/Xoá quảng cáo
 * Giảm dung lượng đường truyền
