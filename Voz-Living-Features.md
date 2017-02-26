@@ -77,4 +77,5 @@ https://voz-living.github.io/voz-living-feedback/
 https://vozforums.com/showthread.php?t=2846050
 ## Facebook Fanpage
 https://www.facebook.com/VozLiving
+## [Donate](https://www.google.com/url?q=https://www.paypal.com/cgi-bin/webscr?cmd%3D_donations%26business%3DPNZVX822GFUW8%26lc%3DVN%26item_name%3DVoz%2520Living%26item_number%3Dvoz%252dliving%26currency_code%3DSGD%26bn%3DPP%252dDonationsBF%253abtn_donate_SM%252egif%253aNonHosted&sa=D&ust=1488145278043000&usg=AFQjCNFnP1kihhR61wb23A7CzGwrl6lKAw)
 
