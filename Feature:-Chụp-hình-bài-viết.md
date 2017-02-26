@@ -14,3 +14,5 @@
 ![](http://i.imgur.com/nXTprcX.png)
 
 _Click vào textbox để copy_
+
+_Lưu ý: nếu hình quá rộng/to có thể bị fail khi upload lên pik.vn_
