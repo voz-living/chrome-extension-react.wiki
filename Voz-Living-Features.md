@@ -1,5 +1,8 @@
 # Các tính năng của Voz Living 
 * [Chuyển trang bằng phím mũi tên](https://github.com/voz-living/chrome-extension-react/wiki/Feature:-Chuy%E1%BB%83n-trang-b%E1%BA%B1ng-ph%C3%ADm-m%C5%A9i-t%C3%AAn-%E1%BB%9F-trang-danh-s%C3%A1ch-th%E1%BB%9Bt)
+* [Chụp hình bài viết / Capture](https://github.com/voz-living/chrome-extension-react/wiki/Feature:-Ch%E1%BB%A5p-h%C3%ACnh-b%C3%A0i-vi%E1%BA%BFt)
+* [Lưu bài viết] (https://github.com/voz-living/chrome-extension-react/wiki/Feature:-L%C6%B0u-b%C3%A0i-vi%E1%BA%BFt)
+* [Tuỳ chọn style với userStyle](https://github.com/voz-living/chrome-extension-react/wiki/Feature:-Tu%E1%BB%B3-ch%E1%BB%8Dn-style-v%E1%BB%9Bi-userStyle)
 * [Dán hình vào khung soạn thảo](https://github.com/voz-living/chrome-extension-react/wiki/Feature:-D%C3%A1n-h%C3%ACnh-v%C3%A0o-khung-so%E1%BA%A1n-th%E1%BA%A3o)
 * [V/v Thông tin người dùng](https://github.com/voz-living/chrome-extension-react/wiki/V-v-D%E1%BB%AF-li%E1%BB%87u-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
 
