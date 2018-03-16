@@ -16,12 +16,16 @@ Sau đó nhấn "Lưu bộ lọc", từ bây giờ tất cả các thớt từ n
 ![](https://i.imgur.com/lgsGjyz.png)
 ![](https://i.imgur.com/YBi0f6M.png)
 ## Cách sử dụng(nâng cao)
-Bộ lọc gồm 3 chức năng chính:
+### Bộ lọc gồm 3 kiểu lọc chính:
+
+![](https://i.imgur.com/kqC1Vw5.png)
 * Highlight (làm nổi bật): chức năng này sẽ tạo viền bao quanh thớt được chọn (không bị ghi đè bởi blacklist, whitelist)
 * Blacklist (danh sách đen): dĩ nhiên là ẩn thớt rồi
 * Whilelist (danh sách trắng): loại trừ những thớt này từ black list ra
+
 Có thể hiểu theo sơ đồ ven sau
 ![](https://i.imgur.com/s3f7kBR.png)
+
 Hình ảnh về tính năng:
 ![](https://i.imgur.com/ncomQYB.png)
 
