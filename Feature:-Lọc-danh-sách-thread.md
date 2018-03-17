@@ -48,7 +48,10 @@ Hình ảnh về tính năng:
 
 - Bạn **bắt buộc** phải thêm dấu gạch chéo ngược **\\** vào trước kí tự đó nếu muốn thêm kí tự đó vào, nếu không bộ lọc sẽ hiểu sai nghĩa: **. -> \\. , [ -> \\[ , * -> \\* , \\ -> \\\\**
 
-- Lựa chọn "i" làm chữ hoa và chữ thường như nhau, bạn không cần phải viết hoa chữ cái
+- Lựa chọn "i" ở cuối phần gõ làm chữ hoa và chữ thường như nhau, bạn không cần phải viết hoa chữ cái để lọc đúng, và ngược lại
 
-- Bộ lọc sẽ kiểm tra xem những chữ có trùng với tên của bài viết(hoặc tên thành viên) không. Ví dụ bạn lọc thành viên "alarm". Bộ lọc sẽ ẩn những thành viên như "alarm" (dĩ nhiên), "alarm clock", "apple alarm". Vậy nên hướng giải quyết là lọc chính xác: bạn hãy thêm kí tự **^** ở đầu và **$** ở cuối để lọc chính xác: "alarm" -> "^alarm$" sẽ chỉ lọc duy nhất thành viên "alarm"
+- Bộ lọc sẽ kiểm tra xem những chữ có trùng với tên của thread(hoặc tên thành viên) không. Ví dụ bạn lọc thành viên "alarm". Bộ lọc sẽ ẩn những thành viên như "alarm" (dĩ nhiên), "alarm clock", "apple alarm". Vậy nên hướng giải quyết là lọc chính xác: bạn hãy thêm kí tự **^** ở đầu và **$** ở cuối để lọc chính xác: "alarm" -> "^alarm$" sẽ chỉ lọc duy nhất thành viên "alarm"
 
+- Giải pháp khi muốn lọc một người (hoặc một thớt) mà chỉ biết vài chữ? 
+
+Lấy ví dụ về thành viên này: phan.minh.tan.69 . Bạn chỉ biết tên họ có chữ "phan" và chữ "tan". Vậy phải làm sao? Câu trả lời là hãy thêm **.*** vào những chữ mà bạn phân vân: "phan**.***tan" Bộ lọc sẽ lọc ra những người như "phan.van.tan", "phanminhtan", "phantan"
