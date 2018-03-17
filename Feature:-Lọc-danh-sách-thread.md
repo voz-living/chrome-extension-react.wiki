@@ -40,4 +40,10 @@ Hình ảnh về tính năng:
 3. Thành viên: Lọc theo tên thành viên.
 ### Một vài quy tắc về regex cơ bản
 
-Đối với các bạn đã sử dụng quen regex 
+Đối với các bạn chưa từng sử dụng regex, thì mình có một số quy tắc cơ bản như sau:
+
+Về cơ bản, regex cũng giống như gõ chữ bình thường,ngoại trừ một số ký tự sau
+
+**. * [ ] ( ) ? | $ ^ \ { }**
+
+Bạn **bắt buộc** phải thêm dấu gạch chéo ngược (\) vào trước kí tự đó: . thành \. , [ thành \[ , . thành \. , 
