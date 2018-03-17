@@ -49,7 +49,7 @@ Hình ảnh về tính năng:
 
 **. * [ ] ( ) ? | $ ^ \ { } +**
 
-- Bạn **bắt buộc** phải thêm dấu gạch chéo ngược **\\** vào trước kí tự đó nếu muốn thêm kí tự đó vào, nếu không bộ lọc sẽ hiểu sai nghĩa: **. -> \\. , [ -> \\[ , \* -> \\* , \\ -> \\\\**
+- Bạn **bắt buộc** phải thêm dấu gạch chéo ngược **\\** vào trước kí tự đó nếu muốn thêm kí tự đó vào, nếu không bộ lọc sẽ hiểu sai nghĩa: **. -> \\. , [ -> \\[ , \* -> \\\* , \\ -> \\\\**
 
 - Lựa chọn "i" ở cuối phần gõ làm chữ hoa và chữ thường như nhau, bạn không cần phải viết hoa chữ cái để lọc đúng, và ngược lại
 
