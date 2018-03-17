@@ -33,11 +33,12 @@ Hình ảnh về tính năng:
 ![](https://i.imgur.com/sFizX3B.png)
 
 **Lọc theo:**
-1. Ignore list: dữ liệu sẽ được lấy từ ignore list của bạn và lọc. Tuy nhiên bạn cần phải bấm vào update ignore list khi mới bật bộ lọc và mỗi khi cập nhật (sẽ cải tiến ở phiên bản sau)
+**1. Ignore list**: dữ liệu sẽ được lấy từ ignore list của bạn và lọc. Tuy nhiên bạn cần phải bấm vào update ignore list khi mới bật bộ lọc và mỗi khi cập nhật (sẽ cải tiến ở phiên bản sau)
 
-2. Tên thread: Lọc theo tên thớt. Sẽ lọc theo regex (Biểu thức chính quy). Chữ i ở cuối tức là không phân biệt chữ hoa & chữ thường(ignore-case)
+**2. Tên thread**: Lọc theo tên thớt. Sẽ lọc theo regex (Biểu thức chính quy). Chữ i ở cuối tức là không phân biệt chữ hoa & chữ thường(ignore-case)
 
-3. Thành viên: Lọc theo tên thành viên(regex). Không phân biệt viết hoa
+**3. Thành viên**: Lọc theo tên thành viên(regex). Không phân biệt viết hoa
+-------------
 ### Một vài quy tắc về regex cơ bản
 
 Đối với các bạn chưa từng sử dụng regex, thì mình có một số quy tắc cơ bản như sau:
@@ -58,5 +59,20 @@ Hình ảnh về tính năng:
 
   - Câu trả lời là hãy thêm **.\*** vào những chữ mà bạn phân vân: "**phan.\*tan**" Bộ lọc sẽ lọc ra những người như "phan.van.tan", "phanminhtan", "phantan"
 ----------------------
-4. Thành viên: Lọc theo tên thành viên. Không phân biệt viết hoa
-### Một vài quy tắc về regex cơ bản
+**4. Số view**: Lọc theo số view của thớt
+
+![](https://i.imgur.com/0hbuhH5.png)
+
+(1) là dấu so sánh. (2) là nơi để nhập số vào. Khi bạn lọc thớt < 500 view, tất cả những thớt <500 view sẽ được ẩn. Bạn cũng có thể nhập số âm vào. Vd: > -1 view. Bộ lọc sẽ ẩn tất cả bài luôn 😄
+
+**5. Số reply**. Tương tự như trên
+
+**6. Sticky thread**: là những thớt được mod ghim vào trên đầu
+![](https://i.imgur.com/Gs9bMnF.png) 
+
+**7. Thành viên BQT**: là những thành viên BQT hiện đang làm việc trong diễn đàn. Danh sách đầy đủ:
+
+![](https://i.imgur.com/5TEuLRN.png)
+
+**8. Mod box này**: nhìn xuống dưới cùng page sẽ thấy. Mỗi box đều có những mod khác nhau
+![](https://i.imgur.com/mUwWeVB.png)
