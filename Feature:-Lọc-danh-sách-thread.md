@@ -39,6 +39,7 @@ Hình ảnh về tính năng:
 **2. Tên thread**: Lọc theo tên thớt. Sẽ lọc theo regex (Biểu thức chính quy). Chữ i ở cuối tức là không phân biệt chữ hoa & chữ thường(ignore-case)
 
 **3. Thành viên**: Lọc theo tên thành viên(regex). Không phân biệt viết hoa
+
 -------------
 ### Một vài quy tắc về regex cơ bản
 
