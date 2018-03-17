@@ -31,7 +31,13 @@ Hình ảnh về tính năng:
 
 ### Bộ lọc có tổng cộng 8 phương thức lọc:
 ![](https://i.imgur.com/sFizX3B.png)
-**Lọc theo:**
-1. Ignore list: dữ liệu sẽ được lấy từ ignore list của bạn và lọc
-2. Tên thread: Lọc theo tên thớt. Sẽ lọc theo regex. Chữ i ở cuối tức là không phân biệt chữ hoa & chữ thường(ignore-case)
 
+**Lọc theo:**
+1. Ignore list: dữ liệu sẽ được lấy từ ignore list của bạn và lọc. Tuy nhiên bạn cần phải bấm vào update ignore list khi mới bật bộ lọc và mỗi khi cập nhật (sẽ cải tiến ở phiên bản sau)
+
+2. Tên thread: Lọc theo tên thớt. Sẽ lọc theo regex (Biểu thức chính quy). Chữ i ở cuối tức là không phân biệt chữ hoa & chữ thường(ignore-case)
+
+3. Thành viên: Lọc theo tên thành viên.
+### Một vài quy tắc về regex cơ bản
+
+Đối với các bạn đã sử dụng quen regex 
