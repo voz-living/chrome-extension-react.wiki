@@ -44,6 +44,6 @@ Hình ảnh về tính năng:
 
 Về cơ bản, regex cũng giống như gõ chữ bình thường,ngoại trừ một số ký tự sau
 
-**. * [ ] ( ) ? | $ ^ \ { }**
+**. * [ ] ( ) ? | $ ^ \ { } +**
 
 Bạn **bắt buộc** phải thêm dấu gạch chéo ngược (\) vào trước kí tự đó, nếu không bộ lọc sẽ hiểu sai nghĩa: **. -> \\. , [ -> \\[ , . -> \\. , \\ -> \\\\**
