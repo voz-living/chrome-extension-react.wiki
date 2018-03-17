@@ -56,4 +56,4 @@ Hình ảnh về tính năng:
 
   - Lấy ví dụ về thành viên này: phan.minh.tan.69 . Bạn chỉ biết tên họ có chữ "phan" và chữ "tan". Vậy phải làm sao?
 
-  - Câu trả lời là hãy thêm **.\*** vào những chữ mà bạn phân vân: "phan**.\***tan" Bộ lọc sẽ lọc ra những người như "phan.van.tan", "phanminhtan", "phantan"
+  - Câu trả lời là hãy thêm **.\*** vào những chữ mà bạn phân vân: "**phan.\*tan**" Bộ lọc sẽ lọc ra những người như "phan.van.tan", "phanminhtan", "phantan"
