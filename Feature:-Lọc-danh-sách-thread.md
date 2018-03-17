@@ -19,9 +19,9 @@ Sau đó nhấn "Lưu bộ lọc", từ bây giờ tất cả các thớt từ n
 ### Bộ lọc gồm 3 kiểu lọc chính:
 
 ![](https://i.imgur.com/kqC1Vw5.png)
-* Highlight (làm nổi bật): chức năng này sẽ tạo viền bao quanh thớt được chọn (không bị ghi đè bởi blacklist, whitelist)
-* Blacklist (danh sách đen): để ẩn thớt rồi
-* Whilelist (danh sách trắng): loại trừ những thớt này từ black list ra
+* Highlight (làm nổi bật): Chức năng này sẽ tạo viền bao quanh thớt được chọn (không bị ghi đè bởi blacklist, whitelist)
+* Blacklist (danh sách đen): Để ẩn thớt
+* Whilelist (danh sách trắng): Loại trừ những thớt này từ black list ra
 
 Có thể hiểu theo sơ đồ sau
 ![](https://i.imgur.com/s3f7kBR.png)
@@ -53,7 +53,7 @@ Hình ảnh về tính năng:
 
 - Lựa chọn "i" ở cuối phần gõ làm chữ hoa và chữ thường như nhau, bạn không cần phải viết hoa chữ cái để lọc đúng, và ngược lại
 
-- Bộ lọc sẽ kiểm tra xem những chữ có trùng với tên của thread(hoặc tên thành viên) không. Ví dụ bạn lọc thành viên "alarm". Bộ lọc sẽ ẩn những thành viên như "alarm" (dĩ nhiên), "alarm clock", "apple alarm". Vậy nên hướng giải quyết là **lọc chính xác**: bạn hãy thêm kí tự **^** ở đầu và **$** ở cuối để lọc chính xác: "alarm" -> "^alarm$" sẽ chỉ lọc duy nhất thành viên "alarm"
+- Bộ lọc sẽ kiểm tra xem những chữ có trùng với tên của thread(hoặc tên thành viên) không. Ví dụ bạn lọc thành viên "alarm". Bộ lọc sẽ ẩn những thành viên như "alarm" (dĩ nhiên), "alarm clock", "apple alarm". Vậy nên hướng giải quyết là **lọc chính xác**: bạn hãy thêm kí tự **^** ở đầu và **$** ở cuối để lọc chính xác: "alarm" -> "**^**alarm**$**" sẽ chỉ lọc duy nhất thành viên "alarm"
 
 - Giải pháp khi muốn lọc một người (hoặc một thớt) mà chỉ biết vài chữ? 
 
@@ -65,17 +65,17 @@ Hình ảnh về tính năng:
 
 ![](https://i.imgur.com/0hbuhH5.png)
 
-(1) là dấu so sánh. (2) là nơi để nhập số vào. Khi bạn lọc thớt < 500 view, tất cả những thớt <500 view sẽ được ẩn. Bạn cũng có thể nhập số âm vào. Vd: > -1 view. Bộ lọc sẽ ẩn tất cả bài luôn 😄
+(1) là dấu so sánh. (2) là nơi để nhập số vào. Khi bạn lọc thớt < 500 view, tất cả những thớt <500 view sẽ được ẩn. Bạn cũng có thể nhập số âm vào. VD: > -1 view. Bộ lọc sẽ ẩn tất cả bài luôn 😄
 
-**5. Số reply**. Tương tự như trên
+**5. Số reply**: Tương tự như trên
 
-**6. Sticky thread**: là những thớt được mod ghim vào trên đầu
+**6. Sticky thread**: Là những thớt được mod ghim vào trên đầu
 ![](https://i.imgur.com/Gs9bMnF.png) 
 
-**7. Thành viên BQT**: là những thành viên BQT hiện đang làm việc trong diễn đàn. Danh sách đầy đủ:
+**7. Thành viên BQT**: Là những thành viên BQT hiện đang làm việc trong diễn đàn. Danh sách đầy đủ:
 
 ![](https://i.imgur.com/5TEuLRN.png)
 
-**8. Mod box này**: nhìn xuống dưới cùng page sẽ thấy. Mỗi box đều có những mod khác nhau
+**8. Mod box này**: Nhìn xuống dưới cùng page sẽ thấy. Mỗi box đều có những mod khác nhau
 
 ![](https://i.imgur.com/mUwWeVB.png)
