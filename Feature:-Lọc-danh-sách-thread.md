@@ -33,6 +33,7 @@ Hình ảnh về tính năng:
 ![](https://i.imgur.com/sFizX3B.png)
 
 **Lọc theo:**
+
 **1. Ignore list**: dữ liệu sẽ được lấy từ ignore list của bạn và lọc. Tuy nhiên bạn cần phải bấm vào update ignore list khi mới bật bộ lọc và mỗi khi cập nhật (sẽ cải tiến ở phiên bản sau)
 
 **2. Tên thread**: Lọc theo tên thớt. Sẽ lọc theo regex (Biểu thức chính quy). Chữ i ở cuối tức là không phân biệt chữ hoa & chữ thường(ignore-case)
