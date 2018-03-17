@@ -20,12 +20,18 @@ Sau đó nhấn "Lưu bộ lọc", từ bây giờ tất cả các thớt từ n
 
 ![](https://i.imgur.com/kqC1Vw5.png)
 * Highlight (làm nổi bật): chức năng này sẽ tạo viền bao quanh thớt được chọn (không bị ghi đè bởi blacklist, whitelist)
-* Blacklist (danh sách đen): dĩ nhiên là ẩn thớt rồi
+* Blacklist (danh sách đen): để ẩn thớt rồi
 * Whilelist (danh sách trắng): loại trừ những thớt này từ black list ra
 
-Có thể hiểu theo sơ đồ ven sau
+Có thể hiểu theo sơ đồ sau
 ![](https://i.imgur.com/s3f7kBR.png)
 
 Hình ảnh về tính năng:
 ![](https://i.imgur.com/ncomQYB.png)
+
+### Bộ lọc có tổng cộng 8 phương thức lọc:
+![](https://i.imgur.com/sFizX3B.png)
+**Lọc theo:**
+1. Ignore list: dữ liệu sẽ được lấy từ ignore list của bạn và lọc
+2. Tên thread: Lọc theo tên thớt. Sẽ lọc theo regex. Chữ i ở cuối tức là không phân biệt chữ hoa & chữ thường(ignore-case)
 
