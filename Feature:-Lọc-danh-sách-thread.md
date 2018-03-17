@@ -19,9 +19,9 @@ Sau đó nhấn "Lưu bộ lọc", từ bây giờ tất cả các thớt từ n
 ### Bộ lọc gồm 3 kiểu lọc chính:
 
 ![](https://i.imgur.com/kqC1Vw5.png)
-* Highlight (làm nổi bật): Chức năng này sẽ tạo viền bao quanh thớt được chọn (không bị ghi đè bởi blacklist, whitelist)
-* Blacklist (danh sách đen): Để ẩn thớt
-* Whilelist (danh sách trắng): Loại trừ những thớt này từ black list ra
+* **Highlight** (làm nổi bật): Chức năng này sẽ tạo viền bao quanh thớt được chọn (không bị ghi đè bởi blacklist, whitelist)
+* **Blacklist** (danh sách đen): Để ẩn thớt
+* **Whilelist** (danh sách trắng): Loại trừ những thớt này từ black list ra
 
 Có thể hiểu theo sơ đồ sau
 ![](https://i.imgur.com/s3f7kBR.png)
