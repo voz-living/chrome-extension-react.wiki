@@ -79,3 +79,5 @@ Hình ảnh về tính năng:
 **8. Mod box này**: Nhìn xuống dưới cùng page sẽ thấy. Mỗi box đều có những mod khác nhau
 
 ![](https://i.imgur.com/mUwWeVB.png)
+
+**9. Số sao**: Số sao mà thớt được đánh giá
