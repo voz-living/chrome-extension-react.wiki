@@ -20,8 +20,8 @@ Sau đó nhấn "Lưu bộ lọc", từ bây giờ tất cả các thớt từ n
 
 ![](https://i.imgur.com/kqC1Vw5.png)
 * **Highlight** (làm nổi bật): Chức năng này sẽ tạo viền bao quanh thớt được chọn (không bị ghi đè bởi blacklist, whitelist)
-* **Blacklist** (danh sách đen): Để ẩn thớt
-* **Whilelist** (danh sách trắng): Loại trừ những thớt này từ black list ra
+* **Blacklist** (danh sách đen): Để ẩn thớt bạn không muốn
+* **Whilelist** (danh sách trắng): Những thớt này sẽ được loại khỏi blacklist
 
 Có thể hiểu theo sơ đồ sau
 ![](https://i.imgur.com/s3f7kBR.png)
@@ -29,8 +29,8 @@ Có thể hiểu theo sơ đồ sau
 Hình ảnh về tính năng:
 ![](https://i.imgur.com/ncomQYB.png)
 
-### Bộ lọc có tổng cộng 8 phương thức lọc:
-![](https://i.imgur.com/sFizX3B.png)
+### Bộ lọc có tổng cộng 9 phương thức lọc:
+![](https://i.imgur.com/0q31lqM.png)
 
 **Lọc theo:**
 
@@ -45,11 +45,9 @@ Hình ảnh về tính năng:
 
 Đối với các bạn chưa từng sử dụng regex, thì mình có một số quy tắc cơ bản như sau:
 
-- Về cơ bản, regex cũng giống như gõ chữ bình thường,ngoại trừ một số ký tự sau
+- Về cơ bản, regex cũng giống như gõ chữ bình thường,ngoại trừ một số ký tự sau **. * [ ] ( ) ? | $ ^ \ { } +**
 
-**. * [ ] ( ) ? | $ ^ \ { } +**
-
-- Bạn **bắt buộc** phải thêm dấu gạch chéo ngược **\\** vào trước kí tự đó nếu muốn thêm kí tự đó vào, nếu không bộ lọc sẽ hiểu sai nghĩa: **. -> \\. , [ -> \\[ , \* -> \\\* , \\ -> \\\\**
+   - Bạn **bắt buộc** phải thêm dấu gạch chéo ngược **\\** vào trước kí tự đó nếu muốn thêm kí tự đó vào, nếu không bộ lọc sẽ hiểu sai nghĩa: **. -> \\. , [ -> \\[ , \* -> \\\* , \\ -> \\\\**
 
 - Lựa chọn "i" ở cuối phần gõ làm chữ hoa và chữ thường như nhau, bạn không cần phải viết hoa chữ cái để lọc đúng, và ngược lại
 
@@ -81,3 +79,7 @@ Hình ảnh về tính năng:
 ![](https://i.imgur.com/mUwWeVB.png)
 
 **9. Số sao**: Số sao mà thớt được đánh giá
+
+![](https://i.imgur.com/EYtzb70.png)
+
+***Nhớ lưu bộ lọc sau khi chỉnh xong***
