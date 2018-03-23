@@ -9,7 +9,7 @@ Cách hoạt động cơ bản của một bộ lọc là dựa trên **những 
 
 Sau khi nhấn, 1 quy tắc mới sẽ được thêm vào. Mặc định đó sẽ là ignore list.
 
-Bạn hãy nhấn vào "Update ignore list" để Voz living lấy dữ liệu từ ignore list của bạn.
+Bạn hãy nhấn vào "**Update ignore list**" để Voz living lấy dữ liệu từ ignore list của bạn.
 
 Sau đó nhấn "**Lưu bộ lọc**" (quan trọng), từ bây giờ tất cả các thớt từ những người có trong ignore list của bạn sẽ được ẩn ở forum (tất nhiên vẫn có thể hiện ra được).
 
