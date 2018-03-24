@@ -29,7 +29,7 @@ Có thể hiểu theo sơ đồ sau
 Hình ảnh về tính năng:
 ![](https://i.imgur.com/ncomQYB.png)
 
-### Bộ lọc có tổng cộng 9 phương thức lọc:
+### Bộ lọc có tổng cộng 9 phương thức lọc (hiện mới update 8):
 ![](https://i.imgur.com/0q31lqM.png)
 
 **Lọc theo:**
