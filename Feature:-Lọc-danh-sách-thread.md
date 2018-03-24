@@ -42,7 +42,8 @@ Hình ảnh về tính năng:
 
 -------------
 ### Một vài quy tắc về regex cơ bản
-**Nếu thớt không có kí tự đặc biệt, hãy nhập tên thớt như bình thường**
+
+_**Nếu thớt không có kí tự đặc biệt, hãy nhập tên thớt như bình thường**_
 
 Đối với các bạn chưa từng sử dụng regex, thì mình có một số quy tắc cơ bản như sau:
 
