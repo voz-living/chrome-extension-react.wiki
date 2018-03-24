@@ -5,6 +5,10 @@
 ## Cách sử dụng(cơ bản)
 Đầu tiên, hãy ra trang danh sách thớt. VD: https://vozforums.com/forumdisplay.php?f=17
 
+Sau đó click vào biểu tượng cái phễu để mở danh sách lọc
+
+![](https://i.imgur.com/3Wvd6As.png)
+
 Cách hoạt động cơ bản của một bộ lọc là dựa trên **những quy tắc**. Để thêm quy tắc các bạn hãy nhấn vào "**Thêm quy tắc mới**".
 
 ![](https://i.imgur.com/LJZFizs.png)
