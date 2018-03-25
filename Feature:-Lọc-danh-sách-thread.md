@@ -99,9 +99,9 @@ _**Nếu thớt không có kí tự đặc biệt, hãy nhập tên thớt như 
 
 Để ẩn một thread ngoài danh sách thread, nhấn vào biểu tượng biển báo cấm ở mỗi tiêu đề thread.
 
-Để không ẩn thread nữa,  vào menu của bộ lọc, chọn **Toggle thread ignore**
+Để không ẩn thread nữa, đầu tiên, hãy vào menu của bộ lọc, chọn **Toggle thread ignore**
 
-![](https://i.imgur.com/GqnKwZn.png)
+![](blob:https://imgur.com/29d53b2e-b2b9-4bf8-90dc-19a5a276a07e)
 
 Với mỗi dòng là một thớt đã ẩn, hãy xoá 1 dòng nếu không muốn ẩn thread đấy nữa
 
