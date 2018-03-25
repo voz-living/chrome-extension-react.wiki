@@ -101,7 +101,7 @@ _**Nếu thớt không có kí tự đặc biệt, hãy nhập tên thớt như 
 
 Để không ẩn thread nữa, đầu tiên, hãy vào menu của bộ lọc, chọn **Toggle thread ignore**
 
-![](blob:https://imgur.com/29d53b2e-b2b9-4bf8-90dc-19a5a276a07e)
+![](https://i.imgur.com/hUH3DXH.png)
 
 Với mỗi dòng là một thớt đã ẩn, hãy xoá 1 dòng nếu không muốn ẩn thread đấy nữa
 
