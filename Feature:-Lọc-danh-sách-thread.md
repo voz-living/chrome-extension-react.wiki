@@ -24,6 +24,8 @@ Sau đó nhấn "**Lưu bộ lọc**" (quan trọng), từ bây giờ tất cả
 
 Ngoài ra, nhấn vào biểu tượng 🚫 trên danh sách thread để ẩn một thread.
 
+![](https://i.imgur.com/2Cep5Qg.png)
+
 ## Cách sử dụng(nâng cao)
 ### Bộ lọc gồm 3 kiểu lọc chính:
 
@@ -98,6 +100,8 @@ _**Nếu thớt không có kí tự đặc biệt, hãy nhập tên thớt như 
 Để ẩn một thread ngoài danh sách thread, nhấn vào biểu tượng biển báo cấm ở mỗi tiêu đề thread.
 
 Để không ẩn thread nữa,  vào menu của bộ lọc, chọn **Toggle thread ignore**
+
+![](https://i.imgur.com/GqnKwZn.png)
 
 Với mỗi dòng là một thớt đã ẩn, hãy xoá 1 dòng nếu không muốn ẩn thread đấy nữa
 
