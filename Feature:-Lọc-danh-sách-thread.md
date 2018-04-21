@@ -17,14 +17,16 @@ Sau khi nhấn, 1 quy tắc mới sẽ được thêm vào. Mặc định đó s
 
 Bạn hãy nhấn vào "**Update ignore list**" để Voz living lấy dữ liệu từ ignore list của bạn.
 
-Sau đó nhấn "**Lưu bộ lọc**" (quan trọng), từ bây giờ tất cả các thớt từ những người có trong ignore list của bạn sẽ được ẩn ở forum (tất nhiên vẫn có thể hiện ra được).
+Sau đó nhấn "**Lưu bộ lọc**" (quan trọng), từ bây giờ tất cả các thớt từ những người có trong ignore list của bạn sẽ được ẩn khỏi forum (tất nhiên vẫn có thể hiện lại được).
 
 ![](https://i.imgur.com/lgsGjyz.png)
-![](https://i.imgur.com/YBi0f6M.png)
 
-Ngoài ra, nhấn vào biểu tượng 🗑  trên danh sách thread để ẩn một thread.
+=> ![](https://i.imgur.com/YBi0f6M.png)
 
-![](https://i.imgur.com/2Cep5Qg.png)
+Ngoài ra, nhấn vào biểu tượng 🗑  trên danh sách thread để ẩn một thread thủ công.
+
+![](https://i.imgur.com/aEVZaHn.png)
+
 
 ## Cách sử dụng(nâng cao)
 ### Bộ lọc gồm 3 kiểu lọc chính:
@@ -37,10 +39,12 @@ Ngoài ra, nhấn vào biểu tượng 🗑  trên danh sách thread để ẩn 
 Có thể hiểu theo sơ đồ sau
 ![](https://i.imgur.com/s3f7kBR.png)
 
+_Những thread bị ẩn thủ công sẽ không hiện highlight nữa._
+
 Hình ảnh về tính năng:
 ![](https://i.imgur.com/ncomQYB.png)
 
-### Bộ lọc có tổng cộng 9 phương thức lọc (hiện mới update 8):
+### Bộ lọc có tổng cộng 9 phương thức lọc:
 ![](https://i.imgur.com/0q31lqM.png)
 
 **Lọc theo:**
@@ -97,7 +101,7 @@ _**Nếu thớt không có kí tự đặc biệt, hãy nhập tên thớt như 
 
 ## Danh sách thread bị ẩn
 
-Để ẩn một thread ngoài danh sách thread, nhấn vào biểu tượng thùng rác ở mỗi tiêu đề thread.
+Để ẩn một thread ngoài danh sách thread, nhấn vào biểu tượng thùng rác (🗑) ở mỗi tiêu đề thread.
 
 Để không ẩn thread nữa, đầu tiên, hãy vào menu của bộ lọc, chọn **Toggle thread ignore**
 
@@ -106,5 +110,13 @@ _**Nếu thớt không có kí tự đặc biệt, hãy nhập tên thớt như 
 Với mỗi dòng là một thớt đã ẩn, hãy xoá 1 dòng nếu không muốn ẩn thread đấy nữa
 
 Nhấn lưu sau khi đã xoá xong
+
+## Nút ẩn thread hoàn toàn
+
+![](https://i.imgur.com/CIzGXP8.png)
+
+Bình thường, những thread bị lọc sẽ có thông báo thread đã bị ẩn. Khi tích vào nút này, những thread bị ẩn sẽ không có thông báo gì nữa, và sẽ không thể hiện lại thread đã ẩn.
+
+![](https://i.imgur.com/j1O8mZj.png)
 
 ***Nhớ lưu bộ lọc sau khi chỉnh xong***
